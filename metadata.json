@@ -1,0 +1,6 @@
+{
+  "name": "Bangla Studio",
+  "description": "গিটহাব প্রোফাইল বিল্ডার ও ডেভেলপার পোর্টফোলিও স্টুডিও",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
