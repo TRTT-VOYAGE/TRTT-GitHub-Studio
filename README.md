@@ -1,4 +1,6 @@
-clientflow
+# TRTT GitHub Studio
+
+A browser-based Bangla studio for building GitHub profile README content and developer portfolio pages.
 
 ---
 
