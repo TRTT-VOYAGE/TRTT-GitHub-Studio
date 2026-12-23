@@ -59,6 +59,10 @@ Each image is the official visual asset used by that hub's own README. Select an
 
 ---
 
+## DIAMOND KING ENGINE Mother Record
+
+This repository's canonical portfolio integration record documents its source-backed features, API boundaries, dependencies, security considerations and verification status: [DIAMOND-KING-ENGINE-MOTHER-RECORD.md](docs/DIAMOND-KING-ENGINE-MOTHER-RECORD.md).
+
 ## Public Spider Web Connection
 
 This repository is listed in the [TRTT Voyage public Spider Web directory](https://trtt-voyage.github.io/TRTT-Voyage-Publishing-Website/spider-web.html) as a GitHub Studio workspace.
