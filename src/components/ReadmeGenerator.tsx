@@ -14,6 +14,7 @@ import {
   ExternalLink,
 } from 'lucide-react';
 import { popularTechBadges, TechBadge } from '../data/techStacks';
+import { normalizeGitHubUsername, normalizePortfolioUrl } from '../utils/readmeLinks.js';
 
 interface ReadmeGeneratorProps {
   initialUsername?: string;
@@ -70,7 +71,8 @@ export function ReadmeGenerator({
 
   // Generate the Raw Markdown
   const markdownContent = React.useMemo(() => {
-    const cleanUser = username.trim() || 'username';
+    const cleanUser = normalizeGitHubUsername(username);
+    const safePortfolioLink = normalizePortfolioUrl(portfolioLink);
     const cleanName = fullName.trim() || 'Developer';
 
     let md = `# Hi there, I'm ${cleanName} 👋\n\n`;
